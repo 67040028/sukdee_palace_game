@@ -1,0 +1,6 @@
+{
+  "name": "สุขดี (Sukdee) — คู่มือดูแลสุขภาพ",
+  "description": "แอพแนะนำการออกกำลังกาย ผักผลไม้มีประโยชน์ และสูตรอาหารเพื่อสุขภาพที่ปรับตามความชอบของคุณ ใช้งานง่ายในเบราว์เซอร์",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
